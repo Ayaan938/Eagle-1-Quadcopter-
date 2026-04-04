@@ -1,0 +1,37 @@
+# Build artifacts
+firmware/build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Arduino IDE
+*.ino.cpp
+/build/
+
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+*.slxc
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Blackbox logs (large binary/CSV files)
+docs/flight_logs/
+*.bbx
+
+# Python
+__pycache__/
+*.pyc
