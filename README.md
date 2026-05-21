@@ -1,4 +1,4 @@
-# 🦅 Eagle-1 Quadcopter
+#  Eagle-1 Quadcopter
 
 <div align="center">
 
@@ -19,7 +19,7 @@
 
 ---
 
-## 📖 Table of Contents
+##  Table of Contents
 
 1. [Project Overview](#-project-overview)
 2. [Features](#-features)
@@ -39,7 +39,7 @@
 
 ---
 
-## 🚁 Project Overview
+##  Project Overview
 
 The **Eagle-1** is a hand-built 250mm quadcopter platform designed as a complete end-to-end aerospace engineering project. Every layer — from carbon fibre frame geometry to the real-time attitude estimation algorithm — was designed, implemented, tested, and iterated from scratch.
 
@@ -58,7 +58,7 @@ The project was conceived as a platform for **control systems research**, partic
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Details |
 |---|---|
@@ -77,7 +77,7 @@ The project was conceived as a platform for **control systems research**, partic
 
 ---
 
-## 🔧 Hardware Specifications
+##  Hardware Specifications
 
 ### Frame
 | Parameter | Value |
@@ -120,7 +120,7 @@ The project was conceived as a platform for **control systems research**, partic
 
 ---
 
-## 📦 Bill of Materials
+##  Bill of Materials
 
 | # | Component | Qty | Unit Price (USD) | Supplier |
 |---|---|---|---|---|
@@ -146,7 +146,7 @@ The project was conceived as a platform for **control systems research**, partic
 
 ---
 
-## 🔌 Wiring & Pinout
+##  Wiring & Pinout
 
 ### STM32F411 Blackpill Pinout
 
@@ -288,7 +288,7 @@ RC Input (SBUS)
 
 ---
 
-## 🔨 Build Guide
+##  Build Guide
 
 ### Prerequisites — Software
 
@@ -363,7 +363,7 @@ pio lib install "jrowberg/I2Cdevlib-MPU6050"
 
 ---
 
-## 📐 Calibration Procedure
+##  Calibration Procedure
 
 ### 1. ESC Calibration (BLHeli_32)
 
@@ -423,7 +423,7 @@ The gyro is calibrated automatically at every power-on if the quad is motionless
 
 ---
 
-## 🎛 PID Tuning
+##  PID Tuning
 
 ### Baseline PID Values (v1.3.0)
 
@@ -468,7 +468,7 @@ STEP 7 — (Angle mode only) Tune outer loop:
 
 ---
 
-## ✈️ Flight Modes
+##  Flight Modes
 
 | Mode | Activation | Behaviour |
 |---|---|---|
@@ -496,7 +496,7 @@ Safety: Will not arm if:
 
 ---
 
-## 📊 Simulations
+##  Simulations
 
 The `simulations/` folder contains a MATLAB/Simulink model of the quadcopter dynamics and the PID control loop. The model was used to pre-tune gains before first flight, reducing bench-tuning time significantly.
 
@@ -533,7 +533,7 @@ run('control_analysis.m')
 
 ---
 
-## 📈 Flight Data & Results
+##  Flight Data & Results
 
 Flight test data is logged to the SD card in CSV format. Sample data from test session `2024-11-14` is in `docs/flight_test_data.csv`.
 
@@ -563,7 +563,7 @@ vbat_mv, rssi_pct
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Quad flips immediately on takeoff
 → Motor rotation direction incorrect. Check motor layout diagram and reverse any two phase wires on offending motors.
@@ -591,7 +591,7 @@ vbat_mv, rssi_pct
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, code style guide, and pull request process.
 
@@ -599,7 +599,7 @@ All contributions — firmware improvements, simulation refinements, documentati
 
 ---
 
-## 📜 Changelog
+##  Changelog
 
 ### v1.3.0 (2024-11-15)
 - Added Mahony AHRS replacing complementary filter → better dynamic angle estimation
@@ -622,7 +622,7 @@ All contributions — firmware improvements, simulation refinements, documentati
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
