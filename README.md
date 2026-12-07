@@ -629,9 +629,6 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fo
 ---
 
 <div align="center">
-
-Built with ❤️, carbon fibre, and a lot of burned motor mounts.
-
 **Eagle-1 — Designed to Fly, Built to Last.**
 
 </div>
