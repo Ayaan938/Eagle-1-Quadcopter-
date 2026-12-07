@@ -629,6 +629,4 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fo
 ---
 
 <div align="center">
-**Eagle-1 — Designed to Fly, Built to Last.**
-
 </div>
