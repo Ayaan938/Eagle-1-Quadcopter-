@@ -206,7 +206,7 @@ Both MPU-6050 and BMP280 can share a single I²C bus. The MPU-6050 AD0 pin is ti
 
 ---
 
-## 🧠 Firmware Architecture
+##  Firmware Architecture
 
 ```
 firmware/
